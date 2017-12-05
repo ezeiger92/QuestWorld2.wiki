@@ -61,3 +61,14 @@ Individual sound settings exist as `sounds.<group>.<label>`. Inside that key, yo
 
 `volume:` (Optional, defaults to `1.0`)
 > The volume to play at.
+
+### Available sounds:
+* quest.click
+* quest.mission-submit
+* quest.mission-reject
+* quest.reward
+* editor.click
+* editor.dialog-add
+* editor.destructive-action-warning
+* editor.destructive-action-click
+* party.click
