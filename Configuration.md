@@ -56,7 +56,7 @@ Individual sound settings exist as `sounds.<group>.<label>`. Inside that key, yo
 `sound:`
 > A sound name from Bukkit. If not found, QuestWorld will print a warning on startup and this sound will not play.
 
-`pitch:` (Optional, defaults to `0.0`)
+`pitch:` (Optional, defaults to `1.0`)
 > The pitch to play at.
 
 `volume:` (Optional, defaults to `1.0`)
