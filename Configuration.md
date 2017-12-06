@@ -1,6 +1,6 @@
 ## Config.yml
 `options.auto-update: true`
-> **Deprecated as of 2.6.9**<br/>
+> **Deprecated in 2.6.9**<br/>
 > Previously controlled the plugin update check added by CS-CoreLib.
 
 `options.quest-check-delay: 60`
@@ -10,7 +10,7 @@
 > Time in minutes between incremental saves. Only data that has changed is written to files.
 
 `options.text-wrap: 32`
-> New in 2.6.9<br/>
+> **New in 2.6.9**<br/>
 > The number of characters allowed on a line of lore (displayed on an item) before the line is split. Text wrap always tries to split at a space, but if a single word is longer than this value, the word will be hyphenated.
 
 `party.max-members: 4`
@@ -20,7 +20,7 @@
 > Allows parties to exist. If false, players will not be able to join or create parties, and the entire party menu will be absent.
 
 `party.auto-kick: 5`
-> New in 2.6.10<br/>
+> **New in 2.6.10**<br/>
 > Time in minutes until a player is kicked from the party for being offline. If the player was the party leader, the party is disbanded.<br/>
 > Using the value `0` causes the party kick to happen immediately after the player disconnects.<br/>
 > Using the value `-1` disables timed party kicks.
@@ -30,9 +30,9 @@
 > This may be split into `on-first-join` and `before-plugin` for clarity.
 
 `dialogue.prefix: ‘&f’`
-> Since 2.6.9:<br/>
-> The prefix applied to text elements of dialogue before they are displayed to the player. Commands will not be prefixed. This is not stored in the dialogue file, but is prepended before the text is sent.<br/>
-> 2.6.8 and earlier:<br/>
+> **2.6.9 and later:**<br/>
+> The prefix applied to text elements of dialogue before they are displayed to the player. Commands will not be prefixed. This is not stored in the dialogue file, but is prepended before the text is sent.<br/><br/>
+> **2.6.8 and earlier:**<br/>
 > The dialogue prefix, applied to all dialogue and stored in the dialogue file.
 
 `data.player: ../../data-storage/Quest World/`
@@ -48,7 +48,7 @@
 `data.presets: presets/`
 > Directory used to create and load presets.
 
-`data.extensions`
+`data.extensions: extensions/`
 > Directory searched when loading extensions. This is not recursive and will not search sub-directories.
 
 ## Sounds.yml
