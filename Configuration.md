@@ -29,7 +29,7 @@
 > If a player has not joined the server since QuestWorld was added, they will recieve a Quest Book on login.<br/>
 > This may be split into `on-first-join` and `before-plugin` for clarity.
 
-`dialogue.prefix: ‘&f’`
+`dialogue.prefix: '&f'`
 > **2.6.9 and later:**<br/>
 > The prefix applied to text elements of dialogue before they are displayed to the player. Commands will not be prefixed. This is not stored in the dialogue file, but is prepended before the text is sent.<br/><br/>
 > **2.6.8 and earlier:**<br/>
