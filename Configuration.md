@@ -1,4 +1,4 @@
-## Config.yml
+# Config.yml
 `options.auto-update: true`
 > **Deprecated in 2.6.9**<br/>
 > Previously controlled the plugin update check added by CS-CoreLib.
@@ -51,7 +51,7 @@
 `data.extensions: extensions/`
 > Directory searched when loading extensions. This is not recursive and will not search sub-directories.
 
-## Sounds.yml
+# Sounds.yml
 Individual sound settings exist as `sounds.<group>.<label>`. Inside that key, you have:<br/>
 `sound:`
 > A sound name from Bukkit. If not found, QuestWorld will print a warning on startup and this sound will not play.
