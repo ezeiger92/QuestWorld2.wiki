@@ -1,6 +1,6 @@
 QuestWorld is a GUI driven questing plugin. In that spirit, the editor is also GUI driven.
 
-## Getting started
+# Getting started
 `/questeditor gui` (or `/qe gui` for short) opens the editor. You will be greeted with a block of 45 red glass panes, and a single piece of paper in the second slot for navigation. We'll ignore this for now.<br/>
 Note: While in the editor, you can safely move items in your inventory.
 
@@ -19,7 +19,7 @@ Exit the editor and open your quest book (`/quests` works too, if you have no bo
 <br/>
 Congrats, you've created a quest!
 
-## Quest settings
+# Quest settings
 Navigate the editor back into your quest. Before anything else, take a look at the "Delete database" button (red wool). It resets all player progress for this quest. If you already completed your quest, click this button so you can complete it again later.
 
 ### Setting a cooldown
